@@ -1,70 +1,124 @@
-# Getting Started with Create React App
+# Redux Toolkit CRUD Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a React.js dashboard application that demonstrates how to fetch data from a public GET API and manage it using Redux Toolkit. The application supports full CRUD (Create, Read, Update, Delete) operations and displays data in a clean dashboard table.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Fetch data from a public API
+- State management using Redux Toolkit
+- Create new records (local Redux state)
+- Read and display data in a table
+- Update existing records
+- Delete records
+- Loading and error handling
+- Clean and modular project structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+- React.js
+- Redux Toolkit
+- JavaScript (ES6+)
+- Axios / Fetch API
+- HTML5
+- CSS3
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## API Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Public API used for fetching data:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+https://jsonplaceholder.typicode.com/users
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Note: This is a mock API. Create, Update, and Delete operations are handled locally in Redux state.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## CRUD Operations Using Redux Toolkit
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Create  
+Add a new record to the Redux store.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Read  
+Fetch data from the API and display it in a table.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Update  
+Edit an existing record and update Redux state.
 
-## Learn More
+Delete  
+Remove a record from Redux state.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## How to Run the Project Locally
 
-### Code Splitting
+### Step 1: Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+git clone https://github.com/gadhwal-10/Redux-CRUD-Assign
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Step 2: Navigate to the Project Folder
 
-### Making a Progressive Web App
+cd assign
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+### Step 3: Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+npm install
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Step 4: Start the Development Server
 
-### `npm run build` fails to minify
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+The application will run on:
+
+http://localhost:3000
+
+---
+
+## Node.js Compatibility Issue
+
+If you encounter the following error:
+
+ERR_OSSL_EVP_UNSUPPORTED
+
+This happens due to incompatibility between Node.js v17+ and older webpack versions used by react-scripts.
+
+### Solution:
+
+- Use Node.js v16 LTS  
+OR  
+- Enable OpenSSL legacy provider
+
+---
+
+## Assignment Objectives Covered
+
+- Fetch data from a public GET API
+- Store and manage data using Redux Toolkit
+- Implement CRUD operations
+- Display data in a dashboard table
+- Handle loading and error states
+- Maintain a clean project structure
+
+---
+
+## Author
+
+Aryan Gadhwal
+
+---
+
+## License
+
+This project is for educational and assignment purposes only.
